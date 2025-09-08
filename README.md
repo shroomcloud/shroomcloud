@@ -1,16 +1,33 @@
-## Hi there 👋
+### Hi there 👋 I'm Maxim
 
-<!--
-**shroomcloud/shroomcloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### I am a Computer Vision Engineer and Data Scientist, specializing in ML/DL model development. 
 
-Here are some ideas to get you started:
+<h3 align="left">Connect with me:</h3>
+<p align="left"> </a> <a href="https://t.me/shroomcloud" target="_blank" ><img align="center" src="https://logolook.net/wp-content/uploads/2023/02/Logo-Telegram.png" alt="telegram" width="55" height="33"/>
+  
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
+</a> <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"> <img src="https://static.tildacdn.com/tild6264-3531-4264-a438-366165396539/2022-12-07_160344-Ph.png" alt="SQL" width="58" height="39"/> 
+</a> <a href="https://hub.docker.com/" target="_blank" rel="noreferrer"> <img src="https://www.clipartmax.com/png/full/204-2045046_there-appears-to-be-a-whale-on-the-bottom-docker-image-icon.png" alt="docker" width="41" height="36"/> 
+</a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
+</a> <a href="https://grafana.com/grafana/" target="_blank" rel="noreferrer"> <img src="https://s3.amazonaws.com/media-p.slid.es/uploads/715617/images/10395025/Grafana_Icon.png" alt="grafana" width="37" height="40"/> 
+<!-- </a> <a href="https://airflow.apache.org/" target="_blank" rel="noreferrer"> <img src="https://avatars.githubusercontent.com/u/33643075?s=280&amp;v=4" alt="airflow" width="35" height="35"/>  -->
+</a> <a href="https://clear.ml/" target="_blank" rel="noreferrer"> <img src="https://avatars.mds.yandex.net/i?id=77ec1da9e522b207ea5d3f112e9df99d_l-5234649-images-thumbs&n=13" alt="clearml" width="40" height="40"/> 
+</a> <a href="https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/introduction/index.html" target="_blank" rel="noreferrer"> <img src="https://cdn.wccftech.com/wp-content/uploads/2014/03/NVIDIA-Logo-768x768.png" alt="nvidia triton & dali" width="40" height="40"/> 
+</a> <a href="https://mlflow.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/mlflow/mlflow/49e69242cbf9ebee3cfbc68cbc1c719dbe6f1648/assets/logo-white.svg" alt="mlflow" width="45" height="60"/> 
+
+
+</a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/>
+</a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> 
+</a> <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"> <img src="https://mephisto.cc/images/thumbnail/fastapi_logo.svg" alt="FastAPI" width="50" height="45"/> 
+</a> <a href="https://streamlit.io/" target="_blank" rel="noreferrer"> <img src="https://global.discourse-cdn.com/graphviz/original/1X/f0d0d26db1f2d99da8472951c60e5a1b782eb6fe.png" alt="streamlit" width="40" height="40"/> 
+</a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> 
+</a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> 
+</a> <a href="https://plotly.com/python/" target="_blank" rel="noreferrer"> <img src="https://snola.es/wp-content/uploads/2017/01/Plotly_logo_for_digital_final_6.png" alt="plotly" width="39" height="40"/> 
+</a> <a href="https://www.ultralytics.com" target="_blank" rel="noreferrer"> <img src="https://avatars.githubusercontent.com/u/135830346?v=4?s=400" alt="ultralytics" width="45" height="45"/> 
+
+
+
+</p>
